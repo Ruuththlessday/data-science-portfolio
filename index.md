@@ -48,3 +48,52 @@ These are descriptive patterns and do not demonstrate causality. The exercise do
 **Project status:** Completed classroom exercise.
 
 **Project code and full README:** [View the project repository](https://github.com/Ruuththlessday/data-science-project)
+
+
+## Mapping the World's Languages
+
+**Research question:** How do language distribution, word order and recorded endangerment vary by region?
+
+**Methods:** The team integrated Glottolog, WALS and a community mirror of the UNESCO Atlas, then produced maps, grouped summaries and a dashboard.
+
+**Key findings:** Word order was available for 1,375 of 8,304 geocoded records (16.6%). Recorded endangered shares were 56% in South America (373/671) and 13% in Africa (296/2,336).
+
+**Limitations:** Word-order coverage varies, and the endangerment comparison depends on the mirror's coverage.
+
+**Project status:** Completed team coursework.
+
+![fig3 endangerment share](images/fig3_endangerment_share.png)
+
+[Project repository](https://github.com/Ruuththlessday/cisc7204-language-project)
+
+## Assignment 01: King County House Prices
+
+**Research question:** How well do housing features predict sale prices?
+
+**Methods:** The notebook uses exploratory plots, linear regression, polynomial features and Ridge regression.
+
+**Key findings:** The saved notebook reports test R² of 0.648 for Ridge and 0.700 with second-degree polynomial features.
+
+**Limitations:** Scores come from one split of a regional course dataset.
+
+**Project status:** Completed classroom exercise.
+
+![waterfront price](images/waterfront-price.png)
+
+[Project repository](https://github.com/Ruuththlessday/cisc7204-assignment-01)
+
+## Assignment 02: Automobile Sales and Recessions
+
+**Research question:** How do average automobile sales compare across recession and non-recession periods?
+
+**Methods:** The notebook groups sales by period and vehicle type and compares descriptive averages with charts.
+
+**Key findings:** The saved comparison shows lower mean automobile sales in recession periods.
+
+**Limitations:** Descriptive averages from the course data do not establish a causal effect.
+
+**Project status:** Completed classroom exercise.
+
+![sales by recession](images/sales-by-recession.png)
+
+[Project repository](https://github.com/Ruuththlessday/cisc7204-assignment-02)
