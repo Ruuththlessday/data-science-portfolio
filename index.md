@@ -1,6 +1,23 @@
-# Data Science Portfolio
+# Ruth Tan — Data Science Portfolio
 
-Welcome! This portfolio showcases a Python-based exploratory data analysis exercise focusing on **education, annual salary, and weekly working hours**.
+## About Me
+
+I am a postgraduate student in Data Science,
+specializing in Marketing Analytics at the
+University of Macau. My interests include
+exploratory data analysis, data visualization,
+and business analytics.
+
+## Technical Skills
+
+- Python and pandas
+- Exploratory data analysis
+- Data cleaning and preprocessing
+- Matplotlib and seaborn
+- Statistical analysis
+- Machine learning
+- GitHub and project documentation
+
 
 ## Featured project: Education, Salary, and Working Hours
 
@@ -30,4 +47,4 @@ These are descriptive patterns and do not demonstrate causality. The exercise do
 
 **Project status:** Completed classroom exercise.
 
-**Project code and full README:** [View the project repository](https://github.com/Ruuththlessday/data-science-portfolio.git)
+**Project code and full README:** [View the project repository](https://github.com/Ruuththlessday/data-science-project)
